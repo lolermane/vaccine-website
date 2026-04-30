@@ -1,0 +1,367 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>From Edward Jenner to Modern Vaccines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,750&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div id="root"></div>
+
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script type="text/babel">
+    const { useEffect, useMemo, useState } = React;
+
+    const pages = [
+      { id: 'home', label: 'Home', eyebrow: 'Public health origin story' },
+      { id: 'discovery', label: 'Discovery', eyebrow: 'The first vaccine' },
+      { id: 'impact', label: 'Impact', eyebrow: 'A global shift' },
+      { id: 'jenner', label: 'Edward Jenner', eyebrow: 'The person behind it' },
+      { id: 'references', label: 'References', eyebrow: 'Sources and credits' }
+    ];
+
+    const timeline = [
+      ['1749', 'Edward Jenner was born in Berkeley, England.'],
+      ['1796', 'Jenner tested his idea using cowpox material.'],
+      ['1798', 'Jenner published his work on vaccination.'],
+      ['1980', 'Smallpox was declared eradicated worldwide.']
+    ];
+
+    const impactItems = [
+      'Jenner’s cowpox experiment led to the first true vaccine.',
+      'Smallpox vaccination spread internationally and helped reduce cases sharply.',
+      'Global vaccination campaigns eventually led to the eradication of smallpox in 1980.',
+      'Vaccines were later developed for diseases such as polio, measles, tetanus, and diphtheria.',
+      'Modern vaccines, including mRNA vaccines, still follow Jenner’s core idea: train the immune system before infection.'
+    ];
+
+    const jennerFacts = [
+      'Born in 1749 and worked as a village doctor in Berkeley, England.',
+      'Paid close attention to local beliefs and observations about disease.',
+      'Heard that milkmaids who had cowpox did not usually get smallpox.',
+      'Tested the idea experimentally, even though the method was controversial.',
+      'Helped lay the foundation for modern immunology.',
+      'Remembered as an important figure in public health and vaccination.'
+    ];
+
+    const pageFromPath = () => {
+      const slug = window.location.pathname.split('/').pop().replace('.html', '') || 'index';
+      if (slug === 'index') return 'home';
+      return pages.some((page) => page.id === slug) ? slug : 'home';
+    };
+
+    function App() {
+      const [activePage, setActivePage] = useState(pageFromPath());
+      const [transitionKey, setTransitionKey] = useState(0);
+      const [showTop, setShowTop] = useState(false);
+
+      useEffect(() => {
+        const onScroll = () => setShowTop(window.scrollY > 450);
+        onScroll();
+        window.addEventListener('scroll', onScroll);
+        return () => window.removeEventListener('scroll', onScroll);
+      }, []);
+
+      const activeMeta = useMemo(
+        () => pages.find((page) => page.id === activePage) || pages[0],
+        [activePage]
+      );
+
+      const navigate = (id) => {
+        if (id === activePage) return;
+        setActivePage(id);
+        setTransitionKey((key) => key + 1);
+        const nextPath = id === 'home' ? 'index.html' : `${id}.html`;
+        window.history.pushState({}, '', nextPath);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      return (
+        <>
+          <header className="hero-shell">
+            <nav className="topbar" aria-label="Main navigation">
+              <a className="brand" href="index.html" onClick={(event) => { event.preventDefault(); navigate('home'); }}>
+                <span className="brand-mark">V</span>
+                <span>
+                  <strong>Vaccine Story</strong>
+                  <small>Jenner to today</small>
+                </span>
+              </a>
+
+              <div className="nav-pills">
+                {pages.map((page) => (
+                  <button
+                    key={page.id}
+                    className={page.id === activePage ? 'active' : ''}
+                    onClick={() => navigate(page.id)}
+                    type="button"
+                  >
+                    {page.label}
+                  </button>
+                ))}
+              </div>
+            </nav>
+
+            {activePage === 'home' && (
+              <section className="hero-grid">
+                <div className="hero-copy reveal">
+                  <p className="eyebrow">{activeMeta.eyebrow}</p>
+                  <h1>From Edward Jenner to modern vaccines</h1>
+                  <p className="hero-lede">
+                    A polished demo about how a country doctor’s smallpox experiment changed medicine, public health, and the way we prepare the immune system before disease strikes.
+                  </p>
+                  <div className="hero-actions">
+                    <button type="button" onClick={() => navigate('discovery')}>Explore the discovery</button>
+                    <button className="ghost" type="button" onClick={() => navigate('impact')}>See the impact</button>
+                  </div>
+                </div>
+
+                <div className="hero-card hero-info-card reveal delay-1">
+                  <div className="hero-info-content">
+                    <p className="eyebrow">Featured Story</p>
+                    <h2>How a simple idea changed disease prevention.</h2>
+                    <p>
+                      Edward Jenner’s work showed that the immune system could be prepared before a dangerous infection appeared. His smallpox research became a turning point in medical history.
+                    </p>
+                    <div className="mini-insights">
+                      <span>Connects historical discovery with modern vaccine science.</span>
+                      <span>Highlights key moments through short, easy-to-scan sections.</span>
+                      <span>Uses media, biography, and references to support the story.</span>
+                    </div>
+                  </div>
+                  <div className="stat-strip">
+                    <span><strong>1796</strong> First vaccine test</span>
+                    <span><strong>1980</strong> Smallpox eradicated</span>
+                  </div>
+                </div>
+              </section>
+            )}
+          </header>
+
+          <main className="page-shell page-fade" key={transitionKey}>
+            {activePage === 'home' && <Home />}
+            {activePage === 'discovery' && <Discovery />}
+            {activePage === 'impact' && <Impact />}
+            {activePage === 'jenner' && <Jenner />}
+            {activePage === 'references' && <References />}
+          </main>
+
+          <button
+            className={`top-button ${showTop ? 'visible' : ''}`}
+            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            type="button"
+            aria-label="Go to top"
+          >
+            Top ↑
+          </button>
+        </>
+      );
+    }
+
+    function Home() {
+      return (
+        <section className="content-grid reveal">
+          <article className="panel span-2">
+            <p className="eyebrow">Why it mattered</p>
+            <h2>Vaccines changed the future of medicine.</h2>
+            <p>
+              Vaccination is one of the most important discoveries in medical history. By safely “training” the immune system, vaccines help the body recognize dangerous germs before they cause serious illness.
+            </p>
+          </article>
+
+          <article className="panel idea-card">
+            <p className="eyebrow">The big idea</p>
+            <h3>Prepare before exposure</h3>
+            <p>
+              Edward Jenner’s work showed that the body could be prepared to fight a disease before being exposed to the real infection. This became the foundation of vaccination.
+            </p>
+          </article>
+
+          <article className="panel">
+            <p className="eyebrow">What you can find</p>
+            <ul className="check-list">
+              <li>How Edward Jenner tested the first smallpox vaccine.</li>
+              <li>How vaccines helped control diseases such as smallpox and polio.</li>
+              <li>A short biography of the doctor behind the idea.</li>
+            </ul>
+          </article>
+
+          <article className="panel timeline-panel span-2">
+            <p className="eyebrow">Quick timeline</p>
+            <h2>Four moments that shaped the story</h2>
+            <div className="timeline">
+              {timeline.map(([year, text]) => (
+                <div className="timeline-item" key={year}>
+                  <strong>{year}</strong>
+                  <span>{text}</span>
+                </div>
+              ))}
+            </div>
+          </article>
+
+          <article className="source-card span-2">
+            <strong>Learn More:</strong> Visit the <a href="https://www.who.int/health-topics/vaccines-and-immunization" target="_blank" rel="noopener">World Health Organization</a> for current information about vaccines and immunization.
+          </article>
+        </section>
+      );
+    }
+
+    function Discovery() {
+      return (
+        <section className="stack reveal">
+          <article className="panel feature-panel">
+            <div>
+              <p className="eyebrow">Smallpox and cowpox</p>
+              <h2>Jenner’s experiment introduced the idea of vaccination.</h2>
+              <p>
+                During the 1700s, smallpox was a feared disease that killed many people and left many survivors with lasting injuries. Before vaccination, some communities used a risky method called variolation, where material from smallpox sores was used to try to create protection.
+              </p>
+              <p>
+                Edward Jenner, an English country doctor, noticed that milkmaids who had caught a mild disease called cowpox seemed less likely to get smallpox. In 1796, he tested this idea by introducing cowpox material to a boy and later testing whether the boy was protected against smallpox. Jenner called this new method “vaccination,” from the Latin word <em>vacca</em>, meaning cow.
+              </p>
+            </div>
+            <img src="{{ url_for('static', filename='images/dried_smallpox_vaccine.jpg') }}" alt="Dried smallpox vaccine sample" />
+          </article>
+
+          <article className="panel">
+            <p className="eyebrow">How it was given</p>
+            <h3>The smallpox vaccine used a bifurcated needle.</h3>
+            <p>
+              The smallpox vaccine was given by pricking the skin with a special bifurcated needle that held a small amount of vaccine. After vaccination, a local reaction usually formed at the site. This reaction, sometimes called a vaccine “take,” showed that the body had responded to the vaccine. The area later scabbed over and often left a small scar.
+            </p>
+          </article>
+
+          <MediaCard
+            title="Animation: Smallpox and Vaccination"
+            caption="A short animation about smallpox and the early vaccination idea."
+            source="{{ url_for('static', filename='videoanim/smallpoxcureanim.mp4') }}"
+          />
+        </section>
+      );
+    }
+
+    function Impact() {
+      return (
+        <section className="stack reveal">
+          <article className="panel impact-hero">
+            <p className="eyebrow">Public health impact</p>
+            <h2>More than 200 years of vaccine development began with one experiment.</h2>
+            <p>
+              Jenner’s smallpox experiment launched more than 200 years of vaccine development. As vaccination spread around the world, it dramatically reduced smallpox and many other dangerous diseases. His work also shaped the basic idea behind modern vaccines: preparing the immune system before a real infection occurs.
+            </p>
+          </article>
+
+          <article className="panel">
+            <p className="eyebrow">How vaccination changed public health</p>
+            <div className="impact-list">
+              {impactItems.map((item, index) => (
+                <div className="impact-item" key={item}>
+                  <span>{String(index + 1).padStart(2, '0')}</span>
+                  <p>{item}</p>
+                </div>
+              ))}
+            </div>
+          </article>
+
+          <MediaCard
+            title="Video: How Vaccines Work"
+            caption="This short video explains how vaccination helps prepare the immune system."
+            source="{{ url_for('static', filename='videoanim/vaccine_video.mp4') }}"
+            track="{{ url_for('static', filename='videoanim/vaccine_subs.vtt') }}"
+          />
+        </section>
+      );
+    }
+
+    function Jenner() {
+      return (
+        <section className="profile-grid reveal">
+          <article className="panel profile-copy">
+            <p className="eyebrow">Biography</p>
+            <h2>Edward Jenner: The Father of Immunology</h2>
+            <p>
+              Edward Jenner was an English country doctor who noticed that milkmaids who caught cowpox did not seem to get smallpox. By testing this idea through careful observation and experimentation, he created the first vaccine and helped begin the modern science of immunology.
+            </p>
+            <div className="fact-grid">
+              {jennerFacts.map((fact) => <span key={fact}>{fact}</span>)}
+            </div>
+          </article>
+
+          <aside className="profile-card">
+            <img src="{{ url_for('static', filename='images/jenner1.jpg') }}" alt="Portrait of Edward Jenner" />
+            <h3>Edward Jenner</h3>
+            <p>English physician and vaccination pioneer.</p>
+          </aside>
+        </section>
+      );
+    }
+
+    function References() {
+      return (
+        <section className="stack reveal">
+          <article className="panel">
+            <p className="eyebrow">Credits</p>
+            <h2>References</h2>
+            <p>This page lists the sources, media files, and design tools used to create this website.</p>
+          </article>
+
+          <ReferenceGroup title="Text and Information Sources" items={[
+            <>The first text section on the Discovery page was written and improved with assistance from ChatGPT.</>,
+            <>The second text section on the Discovery page was based on information from <a href="https://en.wikipedia.org/wiki/Smallpox_vaccine" target="_blank" rel="noopener">Wikipedia: Smallpox Vaccine</a> and then edited with assistance from ChatGPT.</>,
+            <>Information about Edward Jenner was based on <a href="https://en.wikipedia.org/wiki/Edward_Jenner" target="_blank" rel="noopener">Wikipedia: Edward Jenner</a> and the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/" target="_blank" rel="noopener">National Institutes of Health article</a>.</>,
+            <>Additional vaccine information was taken from the <a href="https://www.who.int/health-topics/vaccines-and-immunization" target="_blank" rel="noopener">World Health Organization vaccine and immunization page</a>.</>
+          ]} />
+
+          <ReferenceGroup title="Images and Graphics" items={[
+            <>The virus emoji image was taken from <a href="https://www.emojipng.com/preview/12007330" target="_blank" rel="noopener">EmojiPNG</a>.</>,
+            <>The doctor, cow, child, and vial images used in the PowerPoint animation were generated with ChatGPT.</>,
+            <>The doctor and vial images used in the website banner were generated with ChatGPT.</>
+          ]} />
+
+          <ReferenceGroup title="Video, Audio, and Original Files" items={[
+            <>PowerPoint animation source file: <a href="{{ url_for('static', filename='originals/smallpoxcureanim.pptx') }}">smallpoxcureanim.pptx</a>.</>,
+            <>Music used in the video: Daniel Catala, <em>Elevare</em>.</>
+          ]} />
+        </section>
+      );
+    }
+
+    function ReferenceGroup({ title, items }) {
+      return (
+        <article className="reference-panel">
+          <h3>{title}</h3>
+          <ul>
+            {items.map((item, index) => <li key={index}>{item}</li>)}
+          </ul>
+        </article>
+      );
+    }
+
+    function MediaCard({ title, caption, source, track }) {
+      return (
+        <article className="media-card">
+          <div>
+            <p className="eyebrow">Watch</p>
+            <h3>{title}</h3>
+            <p>{caption}</p>
+          </div>
+          <video controls>
+            <source src={source} type="video/mp4" />
+            {track && <track label="English" kind="subtitles" srcLang="en" src={track} default />}
+            Your browser does not support the video tag.
+          </video>
+        </article>
+      );
+    }
+
+    ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+  </script>
+</body>
+</html>
+

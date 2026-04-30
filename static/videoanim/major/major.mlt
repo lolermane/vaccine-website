@@ -1,0 +1,485 @@
+<?xml version="1.0" standalone="no"?>
+<mlt LC_NUMERIC="C" version="7.33.0" title="Shotcut version 25.10.31" producer="main_bin">
+  <profile description="automatic" width="310" height="310" progressive="1" sample_aspect_num="27460" sample_aspect_den="27460" display_aspect_num="1" display_aspect_den="1" frame_rate_num="60" frame_rate_den="1" colorspace="0"/>
+  <chain id="chain0" out="00:03:45.400">
+    <property name="length">00:03:45.417</property>
+    <property name="eof">pause</property>
+    <property name="resource">C:/Users/Ryan/Downloads/Daniel Catalá - Elevare.mp3</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">audio</property>
+    <property name="meta.media.0.codec.sample_fmt">fltp</property>
+    <property name="meta.media.0.codec.sample_rate">44100</property>
+    <property name="meta.media.0.codec.channels">2</property>
+    <property name="meta.media.0.codec.layout">stereo</property>
+    <property name="meta.media.0.codec.name">mp3float</property>
+    <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+    <property name="meta.media.0.codec.bit_rate">320000</property>
+    <property name="meta.attr.0.stream.encoder.markup">Lavc61.19</property>
+    <property name="meta.media.1.stream.type">video</property>
+    <property name="meta.media.1.stream.frame_rate">90000</property>
+    <property name="meta.media.1.stream.sample_aspect_ratio">0</property>
+    <property name="meta.media.1.codec.width">310</property>
+    <property name="meta.media.1.codec.height">310</property>
+    <property name="meta.media.1.codec.rotate">0</property>
+    <property name="meta.media.1.codec.pix_fmt">rgba</property>
+    <property name="meta.media.1.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.1.codec.colorspace">0</property>
+    <property name="meta.media.1.codec.name">png</property>
+    <property name="meta.media.1.codec.long_name">PNG (Portable Network Graphics) image</property>
+    <property name="meta.media.1.codec.bit_rate">0</property>
+    <property name="meta.attr.1.stream.comment.markup">Other</property>
+    <property name="meta.attr.encoded_by.markup">Pro Tools</property>
+    <property name="meta.attr.originator_reference.markup">aa4XT!a9NsOk</property>
+    <property name="meta.attr.title.markup">Elevare</property>
+    <property name="meta.attr.umid.markup">0x060A2B340101010501010F101300000084A7F40FEDC78000D91794F22974D0BC</property>
+    <property name="meta.attr.time_reference.markup">166165</property>
+    <property name="meta.attr.genre.markup">Unknown</property>
+    <property name="meta.attr.artist.markup">Daniel Catalá</property>
+    <property name="meta.attr.album.markup">Elevare</property>
+    <property name="meta.attr.date.markup">2025</property>
+    <property name="meta.attr.copyright.markup">Licensed for video by Artlist.io</property>
+    <property name="meta.attr.Comment.markup">Unknown</property>
+    <property name="meta.attr.encoder.markup">Lavf61.7.100</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">27460</property>
+    <property name="meta.media.sample_aspect_den">27460</property>
+    <property name="audio_index">0</property>
+    <property name="video_index">1</property>
+    <property name="creation_time">2025-11-28T22:05:40</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">90000</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">0</property>
+    <property name="meta.media.color_trc">2</property>
+    <property name="meta.media.has_b_frames">0</property>
+    <property name="meta.media.width">310</property>
+    <property name="meta.media.height">310</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">full</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="meta.media.top_field_first">0</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="shotcut:hash">8eb9c1787e619bace4cd06773e82c130</property>
+    <property name="ignore_points">0</property>
+    <property name="shotcut:caption">Daniel Catalá - Elevare.mp3</property>
+    <property name="xml">was here</property>
+  </chain>
+  <producer id="producer0" in="00:00:00.000" out="03:59:59.983">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">C:/Users/Ryan/Desktop/major/images/bandaid.jpg</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">1</property>
+    <property name="meta.media.width">3024</property>
+    <property name="meta.media.height">4032</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2025-11-28T22:01:15</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">bandaid.jpg</property>
+    <property name="shotcut:hash">7753138e347b30f85bfd008da95cda2b</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+  </producer>
+  <producer id="producer1" in="00:00:00.000" out="03:59:59.983">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">C:/Users/Ryan/Desktop/major/images/jenner3.jpg</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">1</property>
+    <property name="meta.media.width">1280</property>
+    <property name="meta.media.height">1619</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2025-11-28T22:17:51</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">jenner3.jpg</property>
+    <property name="shotcut:hash">7daaa92ae8338dbe5c0e5344deaa837f</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+  </producer>
+  <playlist id="main_bin" title="Shotcut version 25.10.31">
+    <property name="shotcut:projectAudioChannels">2</property>
+    <property name="shotcut:projectFolder">1</property>
+    <property name="xml_retain">1</property>
+    <entry producer="chain0" in="00:00:00.000" out="00:03:45.400"/>
+    <entry producer="producer0" in="00:00:00.000" out="00:00:03.983"/>
+    <entry producer="producer1" in="00:00:00.000" out="00:00:03.983"/>
+  </playlist>
+  <producer id="black" in="00:00:00.000" out="00:00:20.367">
+    <property name="length">00:00:20.383</property>
+    <property name="eof">pause</property>
+    <property name="resource">0</property>
+    <property name="aspect_ratio">1</property>
+    <property name="mlt_service">color</property>
+    <property name="mlt_image_format">rgba</property>
+    <property name="set.test_audio">0</property>
+  </producer>
+  <playlist id="background">
+    <entry producer="black" in="00:00:00.000" out="00:00:20.367"/>
+  </playlist>
+  <chain id="chain1" out="00:03:45.400">
+    <property name="length">00:03:45.417</property>
+    <property name="eof">pause</property>
+    <property name="resource">C:/Users/Ryan/Downloads/Daniel Catalá - Elevare.mp3</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">audio</property>
+    <property name="meta.media.0.codec.sample_fmt">fltp</property>
+    <property name="meta.media.0.codec.sample_rate">44100</property>
+    <property name="meta.media.0.codec.channels">2</property>
+    <property name="meta.media.0.codec.layout">stereo</property>
+    <property name="meta.media.0.codec.name">mp3float</property>
+    <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+    <property name="meta.media.0.codec.bit_rate">320000</property>
+    <property name="meta.attr.0.stream.encoder.markup">Lavc61.19</property>
+    <property name="meta.media.1.stream.type">video</property>
+    <property name="meta.media.1.stream.frame_rate">90000</property>
+    <property name="meta.media.1.stream.sample_aspect_ratio">0</property>
+    <property name="meta.media.1.codec.width">310</property>
+    <property name="meta.media.1.codec.height">310</property>
+    <property name="meta.media.1.codec.rotate">0</property>
+    <property name="meta.media.1.codec.pix_fmt">rgba</property>
+    <property name="meta.media.1.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.1.codec.colorspace">0</property>
+    <property name="meta.media.1.codec.name">png</property>
+    <property name="meta.media.1.codec.long_name">PNG (Portable Network Graphics) image</property>
+    <property name="meta.media.1.codec.bit_rate">0</property>
+    <property name="meta.attr.1.stream.comment.markup">Other</property>
+    <property name="meta.attr.encoded_by.markup">Pro Tools</property>
+    <property name="meta.attr.originator_reference.markup">aa4XT!a9NsOk</property>
+    <property name="meta.attr.title.markup">Elevare</property>
+    <property name="meta.attr.umid.markup">0x060A2B340101010501010F101300000084A7F40FEDC78000D91794F22974D0BC</property>
+    <property name="meta.attr.time_reference.markup">166165</property>
+    <property name="meta.attr.genre.markup">Unknown</property>
+    <property name="meta.attr.artist.markup">Daniel Catalá</property>
+    <property name="meta.attr.album.markup">Elevare</property>
+    <property name="meta.attr.date.markup">2025</property>
+    <property name="meta.attr.copyright.markup">Licensed for video by Artlist.io</property>
+    <property name="meta.attr.Comment.markup">Unknown</property>
+    <property name="meta.attr.encoder.markup">Lavf61.7.100</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">27460</property>
+    <property name="meta.media.sample_aspect_den">27460</property>
+    <property name="audio_index">0</property>
+    <property name="video_index">1</property>
+    <property name="creation_time">2025-11-28T22:05:40</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">90000</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">0</property>
+    <property name="meta.media.color_trc">2</property>
+    <property name="meta.media.has_b_frames">0</property>
+    <property name="meta.media.width">310</property>
+    <property name="meta.media.height">310</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">full</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="meta.media.top_field_first">0</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="shotcut:hash">8eb9c1787e619bace4cd06773e82c130</property>
+    <property name="ignore_points">0</property>
+    <property name="shotcut:caption">Daniel Catalá - Elevare.mp3</property>
+    <property name="xml">was here</property>
+  </chain>
+  <chain id="chain2" out="00:03:45.400">
+    <property name="length">00:03:45.417</property>
+    <property name="eof">pause</property>
+    <property name="resource">C:/Users/Ryan/Downloads/Daniel Catalá - Elevare.mp3</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">audio</property>
+    <property name="meta.media.0.codec.sample_fmt">fltp</property>
+    <property name="meta.media.0.codec.sample_rate">44100</property>
+    <property name="meta.media.0.codec.channels">2</property>
+    <property name="meta.media.0.codec.layout">stereo</property>
+    <property name="meta.media.0.codec.name">mp3float</property>
+    <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+    <property name="meta.media.0.codec.bit_rate">320000</property>
+    <property name="meta.attr.0.stream.encoder.markup">Lavc61.19</property>
+    <property name="meta.media.1.stream.type">video</property>
+    <property name="meta.media.1.stream.frame_rate">90000</property>
+    <property name="meta.media.1.stream.sample_aspect_ratio">0</property>
+    <property name="meta.media.1.codec.width">310</property>
+    <property name="meta.media.1.codec.height">310</property>
+    <property name="meta.media.1.codec.rotate">0</property>
+    <property name="meta.media.1.codec.pix_fmt">rgba</property>
+    <property name="meta.media.1.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.1.codec.colorspace">0</property>
+    <property name="meta.media.1.codec.name">png</property>
+    <property name="meta.media.1.codec.long_name">PNG (Portable Network Graphics) image</property>
+    <property name="meta.media.1.codec.bit_rate">0</property>
+    <property name="meta.attr.1.stream.comment.markup">Other</property>
+    <property name="meta.attr.encoded_by.markup">Pro Tools</property>
+    <property name="meta.attr.originator_reference.markup">aa4XT!a9NsOk</property>
+    <property name="meta.attr.title.markup">Elevare</property>
+    <property name="meta.attr.umid.markup">0x060A2B340101010501010F101300000084A7F40FEDC78000D91794F22974D0BC</property>
+    <property name="meta.attr.time_reference.markup">166165</property>
+    <property name="meta.attr.genre.markup">Unknown</property>
+    <property name="meta.attr.artist.markup">Daniel Catalá</property>
+    <property name="meta.attr.album.markup">Elevare</property>
+    <property name="meta.attr.date.markup">2025</property>
+    <property name="meta.attr.copyright.markup">Licensed for video by Artlist.io</property>
+    <property name="meta.attr.Comment.markup">Unknown</property>
+    <property name="meta.attr.encoder.markup">Lavf61.7.100</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">27460</property>
+    <property name="meta.media.sample_aspect_den">27460</property>
+    <property name="audio_index">0</property>
+    <property name="video_index">1</property>
+    <property name="creation_time">2025-11-28T22:05:40</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">90000</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">0</property>
+    <property name="meta.media.color_trc">2</property>
+    <property name="meta.media.has_b_frames">0</property>
+    <property name="meta.media.width">310</property>
+    <property name="meta.media.height">310</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">full</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="meta.media.top_field_first">0</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="shotcut:hash">8eb9c1787e619bace4cd06773e82c130</property>
+    <property name="ignore_points">0</property>
+    <property name="shotcut:caption">Daniel Catalá - Elevare.mp3</property>
+    <property name="xml">was here</property>
+    <filter id="filter0" out="00:00:10.283">
+      <property name="window">75</property>
+      <property name="max_gain">20dB</property>
+      <property name="level">00:00:09.300=0;00:00:10.283=-60</property>
+      <property name="channel_mask">-1</property>
+      <property name="mlt_service">volume</property>
+      <property name="shotcut:filter">fadeOutVolume</property>
+      <property name="shotcut:animOut">00:00:01.000</property>
+    </filter>
+  </chain>
+  <playlist id="playlist0">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V1</property>
+    <property name="shotcut:lock">0</property>
+    <entry producer="chain1" in="00:00:00.217" out="00:00:10.283"/>
+    <entry producer="chain2" in="00:00:00.000" out="00:00:10.283"/>
+  </playlist>
+  <producer id="producer2" in="00:00:00.000" out="03:59:59.983">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">C:/Users/Ryan/Desktop/major/images/jenner2.png</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">1</property>
+    <property name="meta.media.width">1280</property>
+    <property name="meta.media.height">720</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2025-11-28T22:15:43</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">jenner2.png</property>
+    <property name="shotcut:hash">eabbcfbab50f5a9f0dedfd4a6736d04d</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter1" out="00:00:03.983">
+      <property name="argument">rshao9</property>
+      <property name="geometry">5 3 100 35 1</property>
+      <property name="family">Verdana</property>
+      <property name="size">310</property>
+      <property name="weight">400</property>
+      <property name="style">normal</property>
+      <property name="fgcolour">#ffffffff</property>
+      <property name="bgcolour">#00000000</property>
+      <property name="olcolour">#aa000000</property>
+      <property name="pad">0</property>
+      <property name="halign">center</property>
+      <property name="valign">bottom</property>
+      <property name="outline">3</property>
+      <property name="opacity">1.0</property>
+      <property name="mlt_service">dynamictext</property>
+      <property name="shotcut:filter">dynamicText</property>
+      <property name="shotcut:usePointSize">0</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+    </filter>
+    <filter id="filter2" out="00:00:03.983">
+      <property name="window">75</property>
+      <property name="max_gain">20dB</property>
+      <property name="level">00:00:00.000=-60;00:00:00.983=0</property>
+      <property name="channel_mask">-1</property>
+      <property name="mlt_service">volume</property>
+      <property name="shotcut:filter">fadeInVolume</property>
+      <property name="shotcut:animIn">00:00:01.000</property>
+    </filter>
+  </producer>
+  <producer id="producer3" in="00:00:00.000" out="03:59:59.983">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">C:/Users/Ryan/Desktop/major/images/jenner3.jpg</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">1</property>
+    <property name="meta.media.width">1280</property>
+    <property name="meta.media.height">1619</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2025-11-28T22:17:51</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">jenner3.jpg</property>
+    <property name="shotcut:hash">7daaa92ae8338dbe5c0e5344deaa837f</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter3" out="00:00:05.167">
+      <property name="start">1</property>
+      <property name="level">00:00:00.000=0;00:00:00.983=1</property>
+      <property name="mlt_service">brightness</property>
+      <property name="shotcut:filter">fadeInBrightness</property>
+      <property name="alpha">1</property>
+      <property name="shotcut:animIn">00:00:01.000</property>
+    </filter>
+    <filter id="filter4" out="00:00:05.167">
+      <property name="argument">In 1796, Edward Jenner tested the first vaccine.</property>
+      <property name="geometry">0 0 310 310 1</property>
+      <property name="family">Verdana</property>
+      <property name="size">310</property>
+      <property name="weight">400</property>
+      <property name="style">normal</property>
+      <property name="fgcolour">#ffffffff</property>
+      <property name="bgcolour">#00000000</property>
+      <property name="olcolour">#aa000000</property>
+      <property name="pad">0</property>
+      <property name="halign">center</property>
+      <property name="valign">bottom</property>
+      <property name="outline">3</property>
+      <property name="opacity">1.0</property>
+      <property name="mlt_service">dynamictext</property>
+      <property name="shotcut:filter">dynamicText</property>
+      <property name="shotcut:usePointSize">0</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+    </filter>
+  </producer>
+  <producer id="producer4" in="00:00:00.000" out="03:59:59.983">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">C:/Users/Ryan/Desktop/major/images/bandaid.jpg</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">1</property>
+    <property name="meta.media.width">3024</property>
+    <property name="meta.media.height">4032</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2025-11-28T22:01:15</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">bandaid.jpg</property>
+    <property name="shotcut:hash">7753138e347b30f85bfd008da95cda2b</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+    <filter id="filter5" in="00:00:00.900" out="00:00:05.033">
+      <property name="start">1</property>
+      <property name="level">00:00:00.000=0;00:00:00.983=1</property>
+      <property name="mlt_service">brightness</property>
+      <property name="shotcut:filter">fadeInBrightness</property>
+      <property name="alpha">1</property>
+      <property name="shotcut:animIn">00:00:01.000</property>
+    </filter>
+  </producer>
+  <playlist id="playlist1">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V2</property>
+    <entry producer="producer2" in="00:00:00.000" out="00:00:03.983"/>
+    <entry producer="producer3" in="00:00:00.000" out="00:00:05.167"/>
+    <entry producer="producer4" in="00:00:00.900" out="00:00:05.033"/>
+  </playlist>
+  <playlist id="playlist2">
+    <property name="shotcut:audio">1</property>
+    <property name="shotcut:name">A1</property>
+    <blank length="00:00:00.017"/>
+  </playlist>
+  <playlist id="playlist3">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V3</property>
+    <blank length="00:00:00.017"/>
+  </playlist>
+  <tractor id="tractor0" title="Shotcut version 25.10.31" in="00:00:00.000" out="00:00:20.367">
+    <property name="shotcut">1</property>
+    <property name="shotcut:projectAudioChannels">2</property>
+    <property name="shotcut:projectFolder">1</property>
+    <property name="shotcut:scaleFactor">1.20102</property>
+    <track producer="background"/>
+    <track producer="playlist0"/>
+    <track producer="playlist1"/>
+    <track producer="playlist2" hide="video"/>
+    <track producer="playlist3"/>
+    <transition id="transition0">
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition id="transition1">
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="compositing">0</property>
+      <property name="distort">0</property>
+      <property name="rotate_center">0</property>
+      <property name="mlt_service">qtblend</property>
+      <property name="threads">0</property>
+      <property name="disable">1</property>
+    </transition>
+    <transition id="transition2">
+      <property name="a_track">0</property>
+      <property name="b_track">2</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition id="transition3">
+      <property name="a_track">1</property>
+      <property name="b_track">2</property>
+      <property name="compositing">0</property>
+      <property name="distort">0</property>
+      <property name="rotate_center">0</property>
+      <property name="mlt_service">qtblend</property>
+      <property name="threads">0</property>
+      <property name="disable">0</property>
+    </transition>
+    <transition id="transition4">
+      <property name="a_track">0</property>
+      <property name="b_track">3</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition id="transition5">
+      <property name="a_track">0</property>
+      <property name="b_track">4</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition id="transition6">
+      <property name="a_track">1</property>
+      <property name="b_track">4</property>
+      <property name="compositing">0</property>
+      <property name="distort">0</property>
+      <property name="rotate_center">0</property>
+      <property name="mlt_service">qtblend</property>
+      <property name="threads">0</property>
+      <property name="disable">0</property>
+    </transition>
+  </tractor>
+</mlt>
