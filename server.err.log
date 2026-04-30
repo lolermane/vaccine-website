@@ -1,0 +1,18 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.68.110:5000
+Press CTRL+C to quit
+127.0.0.1 - - [30/Apr/2026 14:03:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:03:56] "GET /discovery HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:03:57] "GET /impact HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:03:57] "GET /jenner HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:03:57] "GET /references HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:04:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:04:10] "GET /discovery HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:04:10] "GET /impact HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:04:10] "GET /jenner HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:04:10] "GET /references HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:05:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:05:10] "GET /static/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [30/Apr/2026 14:05:12] "GET /static/images/virus.jpg HTTP/1.1" 200 -

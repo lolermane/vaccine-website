@@ -1,0 +1,6 @@
+.codex_deps/
+.venv/
+__pycache__/
+*.pyc
+server.log
+server.err.log
